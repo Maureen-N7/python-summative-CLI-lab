@@ -44,4 +44,54 @@ source venv/bin/activate
 
 ```bash
 pip install -r requirements.txt
+`## Usage
+
+Run the application using Python:
+
+```bash
+python main.py --help
 ```
+
+### Available Commands
+
+**1. Add a user**
+
+```bash
+python main.py add-user --name John --email john@example.com
+```
+
+**2. List users**
+
+```bash
+python main.py list-users
+```
+
+**3. Add a project**
+
+```bash
+python main.py add-project --user-id 1 --title "Website Development" --description "Build a company website" --due-date 2027-01-15
+```
+
+**4. List projects**
+
+```bash
+python main.py list-projects
+```
+
+**5. Add a task**
+
+```bash
+python main.py add-task --project-id 1 --title "Design homepage" --assignee-ids 1
+```
+
+**6. List tasks**
+
+```bash
+python main.py list-tasks --project-id 1
+```
+
+**7. Complete a task**
+
+```bash
+python main.py complete-task --task-id 1
+`````
