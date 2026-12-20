@@ -163,3 +163,23 @@ python-summative-CLI-lab/
 - **main.py** – Runs the command-line application.
 - **requirements.txt** – Lists the required Python dependencies.
 - **.gitignore** – Specifies files and folders Git should ignore.```
+## Application Architecture
+
+The application follows an object-oriented programming approach.
+
+### Main Classes
+
+- **Person:** Provides the basic name and email attributes.
+- **User:** Inherits from Person and manages user information and associated projects.
+- **Project:** Represents a project, including its title, description, due date, owner and tasks.
+- **Task:** Represents an individual task, including its title, status, project and assigned contributors.
+
+### Class Relationships
+
+- User inherits from Person.
+- A User can manage multiple Projects.
+- A Project belongs to a User.
+- A Project can contain multiple Tasks.
+- A Task can have multiple assigned Users.
+
+These relationships help organize the application's data and support project and task management.
