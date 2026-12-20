@@ -94,4 +94,29 @@ python main.py list-tasks --project-id 1
 
 ```bash
 python main.py complete-task --task-id 1
-`````
+`## Testing
+
+The project uses `pytest` to run automated tests and verify that the application works correctly.
+
+### Run all tests
+
+```bash
+pytest -v
+```
+
+### Run tests for a specific module
+
+```bash
+pytest tests/test_user.py -v
+pytest tests/test_project.py -v
+pytest tests/test_task.py -v
+pytest tests/test_storage.py -v
+```
+
+The tests cover:
+
+- User creation and validation.
+- Project creation and validation.
+- Task creation and status management.
+- JSON data storage and retrieval.
+- Relationships between users, projects, and tasks.````
