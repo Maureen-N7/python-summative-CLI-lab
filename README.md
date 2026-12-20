@@ -183,3 +183,90 @@ The application follows an object-oriented programming approach.
 - A Task can have multiple assigned Users.
 
 These relationships help organize the application's data and support project and task management.
+## Data Persistence
+
+The application uses JSON files to store information and preserve data between executions.
+
+The following files are used:
+
+- `users.json` – Stores user information.
+- `projects.json` – Stores project information.
+- `tasks.json` – Stores task information.
+
+The storage functionality is implemented in `utils/storage.py`.
+
+The application supports saving and loading data using Python's built-in JSON library.
+
+## Input Validation
+
+The application uses validation to maintain accurate and consistent data.
+
+Examples of validation include:
+
+- User names cannot be empty.
+- Email addresses must contain an `@` symbol.
+- Project titles cannot be empty.
+- Project descriptions cannot be empty.
+- Due dates must follow the `YYYY-MM-DD` format.
+- Task titles cannot be empty.
+- Task statuses must be valid.
+
+Invalid values raise `ValueError` exceptions where appropriate.
+
+## Task Management
+
+Tasks are associated with projects and can have multiple assigned contributors.
+
+Each task has:
+
+- A unique task ID.
+- A title.
+- A status.
+- An associated project.
+- A list of assigned contributors.
+
+Available task statuses are:
+
+- Pending
+- In Progress
+- Completed
+
+Tasks can be marked as completed through the command-line interface.
+
+## Error Handling
+
+The application includes error handling to improve reliability and provide useful feedback.
+
+Examples include:
+
+- Handling invalid user input.
+- Handling missing users, projects or tasks.
+- Handling invalid JSON data.
+- Handling file reading and writing errors.
+- Providing feedback when an operation is unsuccessful.
+
+## Technologies Used
+
+The project was developed using the following technologies:
+
+- **Python** – Main programming language.
+- **Argparse** – Command-line argument parsing.
+- **Rich** – Formatting terminal output and tables.
+- **JSON** – Data storage and retrieval.
+- **Pytest** – Automated testing.
+- **Git and GitHub** – Version control and project hosting.
+
+## Future Improvements
+
+Possible future enhancements include:
+
+- Editing existing users, projects and tasks.
+- Deleting users, projects and tasks.
+- Searching and filtering records.
+- Adding project progress reports.
+- Improving command-line interaction.
+- Adding more comprehensive automated tests.
+
+## Author
+
+Developed as a Python programming project demonstrating object-oriented programming, command-line application development, JSON persistence and automated testing.
